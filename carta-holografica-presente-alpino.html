@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carta Holográfica - Inglês Aplicado</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    :root{
+      --bg:#06101f;
+      --card:#102030;
+      --accent: linear-gradient(90deg,#58a6ff,#8ec5ff);
+      --glass: rgba(255,255,255,0.05);
+      --text:#eef6ff;
+    }
+    body{
+      margin:0;
+      padding:24px;
+      font-family: system-ui, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 10% 10%, rgba(120,180,255,0.07), transparent),
+        radial-gradient(700px 400px at 80% 90%, rgba(180,220,255,0.05), transparent),
+        var(--bg);
+      -webkit-font-smoothing:antialiased;
+      display:flex;
+      justify-content:center;
+    }
+    .wrap{
+      width:100%;
+      max-width:980px;
+      background:rgba(255,255,255,0.02);
+      border-radius:20px;
+      padding:26px;
+      box-shadow:0 8px 30px rgba(0,0,0,0.5);
+      display:grid;
+      grid-template-columns:1fr 400px;
+      gap:24px;
+      backdrop-filter:blur(6px);
+    }
+    h1{margin:0 0 12px;font-size:22px}
+    .meta{font-size:13px;color:rgba(255,255,255,0.55);margin-bottom:12px}
+    .letter{
+      padding:18px;
+      background:var(--glass);
+      border-radius:12px;
+      white-space:pre-wrap;
+      line-height:1.55;
+    }
+    .promo{
+      margin-top:16px;
+      padding:16px;
+      border-radius:12px;
+      background:rgba(255,255,255,0.03);
+      border:1px solid rgba(255,255,255,0.06);
+    }
+    .price-old{text-decoration:line-through;color:rgba(255,255,255,0.5)}
+    .price-new{font-size:22px;font-weight:800;margin-top:4px}
+    .small{font-size:13px;color:rgba(255,255,255,0.7);margin-top:8px}
+    .btn{
+      margin-top:10px;
+      background:var(--accent);
+      border:none;
+      padding:12px 16px;
+      border-radius:10px;
+      font-weight:800;
+      cursor:pointer;
+    }
+    .ghost{
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.2);
+      color:var(--text);
+      padding:10px 14px;
+      border-radius:10px;
+      cursor:pointer;
+      margin-left:8px;
+    }
+    model-viewer{
+      width:100%;
+      height:360px;
+      border-radius:14px;
+      background:rgba(255,255,255,0.03);
+      border:1px solid rgba(255,255,255,0.05);
+    }
+    .hint{text-align:center;font-size:13px;color:rgba(255,255,255,0.7);margin-top:6px}
+    .reveal{
+      background:transparent;
+      border:none;
+      color:var(--text);
+      cursor:pointer;
+      text-decoration:underline;
+      margin-top:8px;
+    }
+    .coupon{
+      display:none;
+      margin-top:10px;
+      padding:12px;
+      border-radius:10px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.15);
+      text-align:center;
+      font-weight:800;
+    }
+    @media(max-width:900px){
+      .wrap{grid-template-columns:1fr}
+      model-viewer{height:300px}
+    }
+  </style>
+</head>
+
+<body>
+<div class="wrap">
+
+  <div>
+    <h1>Tenho um presente pra você!</h1>
+    <div class="meta">Inglês Aplicado — Carta para quem viveu os Alpes em 2025</div>
+
+    <div class="letter">
+Tenho um presente pra você!
+
+Este ano foi especial para todos nós, enquanto faziamos 20 anos de Inglês Aplicado, podiamos ver sua alegria de estar nos Alpes, praticando Inglês, fazendo novos amigos, experimentando um pouco do que há nesse mundo,
+Você sempre com muita simplicidade e respeito, nos deixou ainda mais orgulhosos de te ter com a gente.
+
+
+Esta carta é pra não ser esquecido, viagens nos moldam, nos fazem maior e por fim, você conseguiu!
+Lembra que estava na dúvida se iria mesmo, um problema aqui, uma questão pra se resolver ali, 
+                                                       E Deus cuidou de tudo...
+
+Que neste ano que se aproxima, você possa confiar ainda mais, duvidar ainda menos, já que o final já sabemos,
+ELE te coloca no alto das montanhas da vida.
+
+Não quero que pare seus estudos, tem mais viagens por ai, há uma certa aurora que Ele quer te mostrar,
+
+                                                    Tenho um presente pra você...
+
+	Presente:
+
+English Immersion de Janeiro, apenas pra quem viajou em 2025 com o Inglês Aplicado 
+75% de desconto, de R$2000 por 497, e você pode presenter alguém da sua familía, amigo também...
+
+resgatar
+    </div>
+
+    <div class="promo">
+      <div class="price-old">R$ 2.000</div>
+      <div class="price-new">R$ 497 <span style="font-size:14px;font-weight:600;color:rgba(255,255,255,0.7)"> (75% OFF)</span></div>
+      <div class="small">Exclusivo para quem viajou com o Inglês Aplicado em 2025.</div>
+
+      <button class="btn" id="resgatar">RESGATAR</button>
+      <button class="ghost" id="download">Baixar HTML</button>
+    </div>
+  </div>
+
+  <aside>
+    <model-viewer src="https://modelviewer.dev/shared-assets/models/Box.glb"
+      ios-src="https://modelviewer.dev/shared-assets/models/Box.usdz"
+      ar ar-modes="webxr scene-viewer quick-look"
+      auto-rotate camera-controls shadow-intensity="0.7"
+      alt="Presente Alpino em AR">
+    </model-viewer>
+
+    <div class="hint">Toque no objeto ou no ícone AR para vê-lo nos Alpes do seu ambiente.</div>
+
+    <button class="reveal" id="showCoupon">Mostrar cupom</button>
+    <div class="coupon" id="couponBox">CUPOM: IA-JAN25</div>
+  </aside>
+
+</div>
+
+<script>
+document.getElementById("showCoupon").onclick = ()=>{
+  document.getElementById("couponBox").style.display = "block";
+};
+document.getElementById("resgatar").onclick = ()=>{
+  document.getElementById("couponBox").style.display = "block";
+};
+document.getElementById("download").onclick = ()=>{
+  const blob = new Blob([document.documentElement.outerHTML],{type:"text/html"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "carta-holografica-presente-alpino.html";
+  a.click();
+};
+</script>
+
+</body>
+</html>
